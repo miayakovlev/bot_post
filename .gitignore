@@ -1,0 +1,7 @@
+.env
+.DS_Store
+credentials.json
+token.json
+seen_events.json
+venv/
+__pycache__/
